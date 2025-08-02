@@ -1,0 +1,9 @@
+<div id="main">
+  @for (item of faceSnaps; track item.title){
+    <app-face-snap [faceSnap]="item"></app-face-snap>
+  }
+  
+</div>
+<div>
+  <a routerLink="">Retour</a>
+</div>

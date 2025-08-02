@@ -1,0 +1,87 @@
+
+
+$bluef: #030027;
+$bluem: #151e3f;
+$bluev: #1CD8D2;
+$grey: #5D737E;
+$clair: #F4D6CC;
+
+
+
+.face-snap-card {
+  padding: 15px;
+  display: grid;
+  flex-direction: column;
+  width: auto;
+  box-shadow: 5px 5px 5px lightgray;
+  background-color: $grey;
+  border-radius: 25px;
+  margin: 10px;
+  
+  .titre{
+    background-color: $clair;
+    border-radius: 15px;
+    padding-left: 15px;
+  }
+  .titre:hover{
+    background-color: rgb(65, 109, 110);
+  }
+  .image{
+    width: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    background-color: aqua;
+    padding-right: 30px;
+  }
+  .image:hover{
+    background-color: rgb(3, 197, 197);
+  }
+  img{
+    width: 100%;
+    height: auto;
+    padding: 15px;
+    border-radius: 20px;
+  }
+  .description{
+    background-color: aquamarine;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding-left: 15px;
+  }
+  .description:hover{
+    background-color: rgb(96, 194, 161);
+  }
+  .snapping{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(172, 236, 228);
+    width: 20%;
+    margin-top: 10px;
+    border-radius: 15px;
+  }
+  .button{
+    border: none;
+    height: 40%;
+    box-shadow: 2px 2px 5px grey;
+    border-radius: 5px;
+  }
+  .button:hover{
+    background-color: lightgray;
+  }
+  .button:active{
+    box-shadow: none;
+    background-color: white;
+  }
+}
+.snapped{
+  background-color: rgba(lightgreen, 0.4); 
+  button {
+    box-shadow: lightgreen 3px 3px 7px;
+    color: darkgreen;
+    &:active {
+      box-shadow: lightgreen 0 0 5px;
+    }
+  }
+}

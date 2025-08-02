@@ -1,0 +1,24 @@
+<div class="face-snap-card" [ngClass]="{snapped: isSnapped}">
+    <div class="titre">
+        <h2>{{faceSnap.title | uppercase}}</h2>
+        <a routerLink="/facesnaps">Back</a>
+        @if(faceSnap.location){
+        <p>Localisation: {{faceSnap.location}}</p>
+        } @else {
+        <p>Localisation non spécifiée</p>
+        }
+    </div>
+    <div class="image">
+        <img [src]="faceSnap.imgUrl" [alt]="faceSnap.title">
+    </div>
+    <div class="description">
+        <p>Description : {{faceSnap.description}}</p>
+        <p>Date de publication : {{faceSnap.createdAt |date: 'd MMMM yyyy, à HH:mm'}}</p>
+    </div>
+    <div class="snapping">
+        <button class="button" (click)="onSnap()">{{snapButtonText}}</button>  
+        <p class="snap"><span [ngStyle]="{color:'rgb(0,'+faceSnap.snaps+',0)'}">
+            {{faceSnap.snaps}}</span></p>
+    </div>
+</div>
+
